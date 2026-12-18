@@ -28,3 +28,8 @@ And now, it has crossed 300 downloads.
 It's not a huge number, but it's nice to know that something I built to solve my own annoyance has been useful to other people too. Even if it saves someone a few minutes or makes using the ERP a little less frustrating, that's good enough for me.
 
 Let's see where it goes.
+
+**Links**
+
+- [Chrome Web Store](https://chromewebstore.google.com/detail/erpsense-psit/cemfoagomhonpemjnjehciigjieojfao)
+- [GitHub Repository](https://github.com/AshishJii/ErpSense)
