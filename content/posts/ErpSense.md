@@ -1,6 +1,6 @@
 ---
-title: "CTF Write-up: TCS HackQuest Season 10"
-date: 2025-12-19
+title: "Fixing the College ERP"
+date: 2025-12-30
 ---
 
 ![ERPSense Thumbnail](/blog/posts/ErpSense_thumbnail.png)
