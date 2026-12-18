@@ -1,9 +1,11 @@
 ---
 title: "Fixing the College ERP"
 date: 2025-12-30
+cover:
+  image: "/blog/posts/ErpSense_thumbnail.png"
+  alt: "Erpsense Cover Image"
+  caption: ""
 ---
-
-![ERPSense Thumbnail](/blog/posts/ErpSense_thumbnail.png)
 
 ErpSense crossed 300 downloads recently. Yo.
 
