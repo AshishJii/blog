@@ -2,7 +2,7 @@
 title: "Fixing the College ERP"
 date: 2025-12-30
 cover:
-  image: "/blog/posts/ErpSense_thumbnail.png"
+  image: "/blog/posts/ErpSense_thumbnail.webp"
   alt: "Erpsense Cover Image"
   caption: ""
 ---

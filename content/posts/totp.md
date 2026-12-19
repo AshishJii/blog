@@ -2,7 +2,7 @@
 title: "TOTP Explained: How a Stopwatch and Math Replaced Your Password"
 date: 2026-03-19
 cover:
-  image: "/blog/posts/TOTP_thumbnail2.png"
+  image: "/blog/posts/TOTP_thumbnail.webp"
   alt: "TOTP thumbnail"
   caption: ""
 ---
